@@ -1,1 +1,2 @@
-To flash the firmware that will be attacked, I had to follow the wiki from the teacher proposing the challenge
+To flash the firmware that will be attacked, I had to follow the wiki from the teacher proposing the challenge: [text](https://github.com/parastuffs/Embedded-Security/wiki#attack-the-vault)
+This firmware can also be found on this repository![text](Firmware to attack)
